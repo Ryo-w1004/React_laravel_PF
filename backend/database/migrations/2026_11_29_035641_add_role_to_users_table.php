@@ -15,7 +15,7 @@ return new class extends Migration
             //管制or隊員
             //在籍or休止・退職/謹慎処分中
             $table->enum('role', ['admin', 'guard'])->default('guard');
-            $table->enum('employee_status', ['active', 'inactive','suspended'])->default('active');
+            $table->enum('employee_status', ['active','inactive','suspended'])->default('active');
         });
     }
 
